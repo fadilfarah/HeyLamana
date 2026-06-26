@@ -1,0 +1,7 @@
+.env
+*.log
+output/
+logs/
+node_modules/
+__pycache__/
+.DS_Store
